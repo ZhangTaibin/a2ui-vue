@@ -1,0 +1,18 @@
+{
+  "name": "docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rsbuild build",
+    "dev": "rsbuild --open"
+  },
+  "dependencies": {
+    "@a2ui/markdown-it": "^0.0.4",
+    "@fontsource/material-symbols-outlined": "^5.2.45",
+    "@taibin/a2ui-vue": "workspace:*"
+  },
+  "devDependencies": {
+    "@rsbuild/core": "^2.0.9"
+  }
+}

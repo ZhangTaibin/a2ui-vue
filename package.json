@@ -1,0 +1,45 @@
+{
+  "name": "@taibin/a2ui-vue",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rslib && vue-tsc",
+    "build:docs": "pnpm --filter docs build",
+    "dev": "pnpm --filter docs dev",
+    "format": "biome format --write . docs",
+    "lint": "biome check --write . docs"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@biomejs/biome": "2.4.16",
+    "@rsbuild/plugin-babel": "^1.2.1",
+    "@rsbuild/plugin-vue": "^1.2.9",
+    "@rsbuild/plugin-vue-jsx": "^2.0.1",
+    "@rslib/core": "^0.22.0",
+    "typescript": "^6.0.3",
+    "vue": "^3.5.35",
+    "vue-tsc": "^3.3.2"
+  },
+  "peerDependencies": {
+    "vue": "^3.2.0"
+  },
+  "private": true,
+  "dependencies": {
+    "@a2ui/web_core": "^0.10.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZhangTaibin/a2ui-vue.git"
+  },
+  "homepage": "https://github.com/ZhangTaibin/a2ui-vue#readme"
+}

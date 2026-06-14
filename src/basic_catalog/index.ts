@@ -1,0 +1,87 @@
+/**
+ * Copyright 2026 Google LLC
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+import { Catalog } from '@a2ui/web_core/v0_9';
+import { BASIC_FUNCTIONS } from '@a2ui/web_core/v0_9/basic_catalog';
+import type { VueComponentImplementation } from '../A2uiSurface';
+import { AudioPlayer } from './components/AudioPlayer';
+import { Button } from './components/Button';
+import { Card } from './components/Card';
+import { CheckBox } from './components/CheckBox';
+import { ChoicePicker } from './components/ChoicePicker';
+import { Column } from './components/Column';
+import { DateTimeInput } from './components/DateTimeInput';
+import { Divider } from './components/Divider';
+import { Icon } from './components/Icon';
+import { Image } from './components/Image';
+import { List } from './components/List';
+import { Modal } from './components/Modal';
+import { Row } from './components/Row';
+import { Slider } from './components/Slider';
+import { Tabs } from './components/Tabs';
+import { Text } from './components/Text';
+import { TextField } from './components/TextField';
+import { Video } from './components/Video';
+
+const basicComponents: VueComponentImplementation[] = [
+  Text,
+  Image,
+  Icon,
+  Video,
+  AudioPlayer,
+  Row,
+  Column,
+  List,
+  Card,
+  Tabs,
+  Divider,
+  Modal,
+  Button,
+  TextField,
+  CheckBox,
+  ChoicePicker,
+  Slider,
+  DateTimeInput,
+];
+
+export * from './context/MarkdownContext';
+
+export const basicCatalog = new Catalog<VueComponentImplementation>(
+  'https://a2ui.org/specification/v0_9/catalogs/basic/catalog.json',
+  basicComponents,
+  BASIC_FUNCTIONS,
+);
+
+export {
+  AudioPlayer,
+  Button,
+  Card,
+  CheckBox,
+  ChoicePicker,
+  Column,
+  DateTimeInput,
+  Divider,
+  Icon,
+  Image,
+  List,
+  Modal,
+  Row,
+  Slider,
+  Tabs,
+  Text,
+  TextField,
+  Video,
+};
